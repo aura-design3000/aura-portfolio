@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="portfolio">
+    <h1>My Work</h1>
+
+    <div class="card">
+      <img src="design1.jpg" alt="Project">
+      <h3>Instagram Post Design</h3>
+      <button onclick="openPopup()">View Project</button>
+    </div>
+  </section>
+
+  <!-- Popup Modal -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h2>Project Details</h2>
+      <p>This design was made for a clothing brand promotion.</p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
